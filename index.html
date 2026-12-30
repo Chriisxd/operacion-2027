@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <title>OPERACIÓN 2027</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="scanline"></div>
+  <main class="shell">
+    <header class="topbar"><span>O / 27</span><span>ARCHIVO CLASIFICADO · NIVEL ROJO</span></header>
+
+    <section class="screen active" id="welcome">
+      <p class="eyebrow">SISTEMA DE ACCESO // 2027</p>
+      <h1>OPERACIÓN <em>2027</em></h1>
+      <p class="lead">Una investigación especial está esperando por ti.</p>
+      <div class="stamp">EXPEDIENTE CONFIDENCIAL<br><strong>N.º 024</strong></div>
+      <button class="primary" data-go="briefing">INICIAR INVESTIGACIÓN <span>↗</span></button>
+    </section>
+
+    <section class="screen" id="briefing">
+      <p class="eyebrow">EXPEDIENTE 024 // BRIEFING</p>
+      <h2>Tenemos una misión para ti.</h2>
+      <p>Alguien ha protegido un mensaje especial detrás de tres pruebas. Tu objetivo es resolverlas, recuperar las claves y descubrir lo que se esconde al final.</p>
+      <div class="brief-grid"><div><small>AGENTE</small><b>INVESTIGADORA ESPECIAL</b></div><div><small>PRUEBAS</small><b>03 MISIONES</b></div><div><small>ESTADO</small><b>ESPERANDO ACCESO</b></div></div>
+      <button class="primary" data-go="mission1">ACEPTAR MISIÓN</button>
+    </section>
+
+    <section class="screen" id="mission1">
+      <p class="eyebrow">MISIÓN 01 // CRIPTOANÁLISIS</p>
+      <div class="mission-head"><span class="mission-no">01</span><div><h2>El código perdido</h2><p>Una fecha guarda la primera clave.</p></div></div>
+      <div class="clue">«No busques en un calendario de este año. Piensa en el día en que comenzó la historia de quien preparó esta operación. El mes no importa: solo el número del día».</div>
+      <label for="answer1">INTRODUCE EL CÓDIGO</label>
+      <input id="answer1" inputmode="numeric" maxlength="2" placeholder="??">
+      <p class="feedback" id="feedback1"></p>
+      <button class="primary" id="check1">VERIFICAR CÓDIGO</button>
+      <button class="hint" id="hint1">SOLICITAR PISTA <span>(1)</span></button>
+      <p class="tiny">La respuesta se personaliza con el día de cumpleaños del creador.</p>
+    </section>
+
+    <section class="screen" id="mission2">
+      <p class="eyebrow">MISIÓN 02 // ANÁLISIS VISUAL</p>
+      <div class="mission-head"><span class="mission-no">02</span><div><h2>Encuentra la señal</h2><p>No todo lo que parece diferente lo es.</p></div></div>
+      <div class="mission-status"><span id="stageLabel">ETAPA 1 / 3</span><span id="progressLabel">0 DE 3 SEÑALES</span></div>
+      <div class="clue" id="visualClue">Escanea el campo. Encuentra el único símbolo que no pertenece al patrón. Observa los detalles, no solo la forma general.</div>
+      <div class="visual-board" id="visualBoard" aria-label="Cuadrícula de símbolos para encontrar la señal"></div>
+      <p class="feedback" id="feedback2">Analiza con calma. Cada etapa cambia la regla.</p>
+      <div class="mission-actions"><button class="hint" id="hint2">REVELAR PISTA <span>(2 disponibles)</span></button><button class="hint" id="reset2">REINICIAR ETAPA</button></div>
+      <div class="timer-line"><span>TIEMPO DE INVESTIGACIÓN</span><strong id="timer">00:00</strong></div>
+    </section>
+
+    <section class="screen" id="mission3">
+      <p class="eyebrow">MISIÓN 03 // DESCIFRADO FINAL</p>
+      <div class="mission-head"><span class="mission-no">03</span><div><h2>La última clave</h2><p>Todo conduce al comienzo de un nuevo capítulo.</p></div></div>
+      <div class="clue">«No soy un lugar, pero todos esperan llegar a mí. Aparezco después de diciembre y traigo 365 nuevas oportunidades. ¿Quién soy?»</div>
+      <input id="answer3" placeholder="Escribe tu respuesta">
+      <p class="feedback" id="feedback3"></p>
+      <button class="primary" id="check3">DESCIFRAR</button>
+      <button class="hint" id="hint3">SOLICITAR PISTA</button>
+    </section>
+
+    <section class="screen universe" id="universe">
+      <p class="eyebrow">ACCESO CONCEDIDO // ARCHIVO DESBLOQUEADO</p>
+      <h2>El universo también guarda deseos.</h2>
+      <p>Toca las estrellas para descubrir algunos mensajes. Cada una tiene algo que decir.</p>
+      <div class="stars" id="stars"></div>
+      <div class="star-message" id="starMessage">Selecciona una estrella para revelar su mensaje.</div>
+      <button class="primary" id="toFinal">CONTINUAR</button>
+    </section>
+
+    <section class="screen finale" id="finale">
+      <p class="eyebrow">MISIÓN COMPLETADA // 01.01.2027</p>
+      <div class="fireworks" aria-hidden="true">✦　✧　✹　✧　✦</div>
+      <h1>¡Feliz Año Nuevo <em>2027</em>!</h1>
+      <p class="dedication">Bien mi ni 👫 qué bonito haber compartido un nuevo año contigo 💯. Me alegra cada día conocerte mejor, conocer más cada parte de tu cuerpo. Conocimos muchos lugares bonitos, regresamos a un viaje a donde siempre me gusta ir ⛪. Muchas cosas bonitas vivimos este año, mi ni. Gracias por acompañarme en todas mis aventuras, en los momentos malos, por todos los consejos que me diste para seguir adelante. Gracias por creer en mí, por consentirme, mimarme y disculparme una y otra vez. Te has ganado mi cariño y ya recordé que sí eres la misma persona que conocí en la Bichos y que me mostró su humildad y manera sencilla de hacer amigos. Es la misma personalidad con la cual disfruté aquella tarde que estaba KO sobre la mesa 😵‍💫. Eres tú mismo, mi gatita hermosa de la Bichos jajaja.<br><br>Una mención especial quería escribirla aquí también. Le agradezco y extraño a mi Keila, que me dio fuerzas en el momento que estaba en el fondo. Partió de mi lado, ya es un año completo sin ella, pero es momento de que descanse en paz y que me espere en un lugar bonito. La amé muchísimo y nos volveremos a encontrar, mi fiel amiga 🐶.<br><br>Deseo de corazón que este nuevo año esté lleno de alegrías, oportunidades y sueños cumplidos para ti. Que nunca te falten razones para sonreír, fuerzas para seguir adelante y momentos bonitos que guardar en tu corazón. Gracias por ser parte de mi vida. Ojalá este 2027 nos regale nuevas aventuras, muchas risas y recuerdos que todavía no imaginamos. Que lo bonito apenas esté comenzando. ❤️<br><br>No sé si lograré el siguiente año seguir cumpliendo mis sueños, pero al menos este año sí cumplí lo que me propuse: trabajar y con eso ayudar a mi mamá a su operación, que es lo que realmente me importaba. Gracias a Dios también y a ti, mi gatita hermosa. ❤️</p>
+      <div class="signature">FIN DEL EXPEDIENTE <span>♥</span></div>
+    </section>
+    <footer>SECURE CONNECTION <span>●</span> ALL SYSTEMS OPERATIONAL</footer>
+  </main>
+  <script src="js/missions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
